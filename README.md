@@ -130,7 +130,7 @@ pixi run xcorr-count-sliding
 
 #### Motion Control
 
-We re-use the motion controller framework from the core [QVPR/teach-repeat](https://github.com/QVPR/teach-repeat) repository. While the localizer node is running, open a new terminal window to run the go-to-pose controller node:
+We re-use the proportional motion controller framework from [QVPR/teach-repeat](https://github.com/QVPR/teach-repeat) and the sliding mode controller from [payam-nourizadeh/skid_steer_sliding_mode_controller](https://github.com/payam-nourizadeh/skid_steer_sliding_mode_controller) repositories. While the localizer node is running, open a new terminal window to run the go-to-pose controller node:
 
 ```bash
 cd cakin_ws
